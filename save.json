@@ -1,0 +1,59 @@
+{
+  "altin": 4928,
+  "acik_bolum": 10,
+  "secili_karakter": "Ninja",
+  "sahip_karakterler": [
+    "Çırak",
+    "Okçu",
+    "Büyücü",
+    "Şövalye",
+    "Ninja"
+  ],
+  "karakter_yukseltmeleri": {
+    "Çırak": {
+      "can": 5,
+      "dayaniklilik": 2,
+      "guc": 2
+    },
+    "Okçu": {
+      "can": 1,
+      "dayaniklilik": 1,
+      "guc": 1
+    },
+    "Büyücü": {
+      "can": 5,
+      "dayaniklilik": 5,
+      "guc": 5
+    },
+    "Şövalye": {
+      "can": 5,
+      "dayaniklilik": 5,
+      "guc": 5
+    },
+    "Ninja": {
+      "can": 5,
+      "dayaniklilik": 5,
+      "guc": 5
+    }
+  },
+  "secili_silah": "Çekiç",
+  "sahip_silahlar": [
+    "Hançer",
+    "Balta",
+    "Çekiç"
+  ],
+  "secili_yay": "Uzun Yay",
+  "sahip_yaylar": [
+    "Kısa Yay",
+    "Avcı Yayı",
+    "Uzun Yay"
+  ],
+  "ok_sayisi": 0,
+  "bomba_gucu": 1,
+  "esyalar": {
+    "Ekstra Can": 0,
+    "Hızlı Ateş": 2,
+    "Kalkan": 0
+  },
+  "seviye": 9
+}
